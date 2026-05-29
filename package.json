@@ -10,7 +10,7 @@
     "test:mcp": "npm run build && node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --testMatch \"**/tests/**/*.test.mjs\""
   },
   "dependencies": {
-    "@langchain/community": "^0.2.24",
+    "@langchain/community": "^1.1.29",
     "@langchain/openai": "^1.2.7",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "@qdrant/js-client-rest": "^1.15.0",
